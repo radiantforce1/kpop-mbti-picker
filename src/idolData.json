@@ -32,6 +32,10 @@
     "Personality": "ENFJ"
   },
   {
+    "Name (Group)": "Achiraya (OURBIRTHDAY)",
+    "Personality": "ESFP"
+  },
+  {
     "Name (Group)": "Adora",
     "Personality": "ENFP"
   },
@@ -186,6 +190,11 @@
   {
     "Name (Group)": "An Yuchan",
     "Personality": "INFP"
+  },
+  {
+    "Name (Group)": "An Yujin (IVE)",
+    "Personality": "ISTP",
+    "Former Groups": ["IZ*ONE"]
   },
   {
     "Name (Group)": "An Yul",
@@ -406,6 +415,10 @@
   {
     "Name (Group)": "B.I (iKON)",
     "Personality": "INFP"
+  },
+  {
+    "Name (Group)": "Baby (OURBIRTHDAY)",
+    "Personality": "INTJ"
   },
   {
     "Name (Group)": "Baby Soul (Lovelyz)",
@@ -904,32 +917,12 @@
     "Personality": "ENFJ"
   },
   {
-    "Name (Group)": "ChaeYeon (tripleS)",
-    "Personality": "ESFP"
-  },
-  {
     "Name (Group)": "Chaeyeon (I.O.I)",
     "Personality": "ISFJ"
   },
   {
-    "Name (Group)": "Im Nayoung (I.O.I)",
-    "Personality": "ISFJ"
-  },
-  {
-    "Name (Group)": "Kang Mina (I.O.I)",
-    "Personality": "ISFP"
-  },
-  {
-    "Name (Group)": "Pinky/Kyulkyung (I.O.I)",
+    "Name (Group)": "ChaeYeon (tripleS)",
     "Personality": "ESFP"
-  },
-  {
-    "Name (Group)": "Sejeong (I.O.I)",
-    "Personality": "ENFP"
-  },
-  {
-    "Name (Group)": "Sohye (I.O.I)",
-    "Personality": "INFP"
   },
   {
     "Name (Group)": "Chaeyoung (fromis_9)",
@@ -1106,6 +1099,10 @@
   {
     "Name (Group)": "Cho Haeun",
     "Personality": "ISFP"
+  },
+  {
+    "Name (Group)": "Cho Hyejin (OURBIRTHDAY)",
+    "Personality": "ENFJ"
   },
   {
     "Name (Group)": "Cho Minseo",
@@ -1316,6 +1313,10 @@
     "Personality": "ESTP"
   },
   {
+    "Name (Group)": "Coco (H//PE Princess)",
+    "Personality": "ENFP"
+  },
+  {
     "Name (Group)": "Coco (KAACHI)",
     "Personality": "INTJ"
   },
@@ -1352,12 +1353,12 @@
     "Personality": "INTJ"
   },
   {
-    "Name (Group)": "D.O. (EXO)",
-    "Personality": "ISTJ"
-  },
-  {
     "Name (Group)": "D'om (SEVEN TO EIGHT)",
     "Personality": "ENTP"
+  },
+  {
+    "Name (Group)": "D.O. (EXO)",
+    "Personality": "ISTJ"
   },
   {
     "Name (Group)": "D1 (DKB)",
@@ -1729,6 +1730,10 @@
     "Personality": "ISTJ"
   },
   {
+    "Name (Group)": "Doi (H//PE Princess)",
+    "Personality": "INTJ"
+  },
+  {
     "Name (Group)": "Dojin (ENOi)",
     "Personality": "INFP"
   },
@@ -1837,12 +1842,12 @@
     "Personality": "ISFP"
   },
   {
-    "Name (Group)": "Doyeon (KIIRAS)",
-    "Personality": "ENFJ"
-  },
-  {
     "Name (Group)": "Doyeon (I.O.I)",
     "Personality": "ISTP"
+  },
+  {
+    "Name (Group)": "Doyeon (KIIRAS)",
+    "Personality": "ENFJ"
   },
   {
     "Name (Group)": "Doyeon (Weki Meki)",
@@ -1897,10 +1902,6 @@
     "Personality": "INFP"
   },
   {
-    "Name (Group)": "E:U (EVERGLOW)",
-    "Personality": "ENFP"
-  },
-  {
     "Name (Group)": "E.an (NCHIVE)",
     "Personality": "ENFJ"
   },
@@ -1910,6 +1911,10 @@
   },
   {
     "Name (Group)": "E.sha (X:IN)",
+    "Personality": "ENFP"
+  },
+  {
+    "Name (Group)": "E:U (EVERGLOW)",
     "Personality": "ENFP"
   },
   {
@@ -1943,6 +1948,10 @@
   {
     "Name (Group)": "EJ (ALICE)",
     "Personality": "INTJ"
+  },
+  {
+    "Name (Group)": "Elena (TUIDE)",
+    "Personality": "ISTJ"
   },
   {
     "Name (Group)": "Elisia (UNIS)",
@@ -2610,8 +2619,9 @@
     "Personality": "INTP"
   },
   {
-    "Name (Group)": "Han Yu Jin (ZEROBASEONE)",
-    "Personality": "INFJ"
+    "Name (Group)": "Han Yu Jin (AND2BLE)",
+    "Personality": "INFJ",
+    "Former Groups": ["ZEROBASEONE"]
   },
   {
     "Name (Group)": "Hana (FIFTY FIFTY)",
@@ -3556,6 +3566,10 @@
     "Personality": "ISTJ"
   },
   {
+    "Name (Group)": "Im Nayoung (I.O.I)",
+    "Personality": "ISFJ"
+  },
+  {
     "Name (Group)": "Im Siu",
     "Personality": "INFJ"
   },
@@ -3782,6 +3796,10 @@
   {
     "Name (Group)": "James",
     "Personality": "INFP"
+  },
+  {
+    "Name (Group)": "James (CORTIS)",
+    "Personality": "INTP"
   },
   {
     "Name (Group)": "James (dearALICE)",
@@ -4081,6 +4099,10 @@
   },
   {
     "Name (Group)": "Jia (TRI.BE)",
+    "Personality": "ENFJ"
+  },
+  {
+    "Name (Group)": "Jia (TUIDE)",
     "Personality": "ENFJ"
   },
   {
@@ -4605,6 +4627,10 @@
     "Personality": "ENFP"
   },
   {
+    "Name (Group)": "Juhoon (CORTIS)",
+    "Personality": "ISFP"
+  },
+  {
     "Name (Group)": "Juhyeon (LIGHTSUM)",
     "Personality": "INTJ"
   },
@@ -5037,6 +5063,10 @@
     "Personality": "ENTP"
   },
   {
+    "Name (Group)": "Kang Mina (I.O.I)",
+    "Personality": "ISFP"
+  },
+  {
     "Name (Group)": "Kang Minhyuk (CNBLUE)",
     "Personality": "ESFJ"
   },
@@ -5063,6 +5093,10 @@
   {
     "Name (Group)": "Kang Yebin",
     "Personality": "ENFJ"
+  },
+  {
+    "Name (Group)": "Kang Yeseul (KEYVEATZ)",
+    "Personality": "INFP"
   },
   {
     "Name (Group)": "Kang Yuchan (A.C.E)",
@@ -5241,6 +5275,10 @@
     "Personality": "ENFP"
   },
   {
+    "Name (Group)": "Keonho (CORTIS)",
+    "Personality": "INTP"
+  },
+  {
     "Name (Group)": "Keris",
     "Personality": "ISFP"
   },
@@ -5311,6 +5349,10 @@
   {
     "Name (Group)": "Kiki (Hidden Glow)",
     "Personality": "ENTP"
+  },
+  {
+    "Name (Group)": "Kilala (OURBIRTHDAY)",
+    "Personality": "ENFP"
   },
   {
     "Name (Group)": "Kim (VVUP)",
@@ -5410,8 +5452,9 @@
     "Personality": "ENFP"
   },
   {
-    "Name (Group)": "Kim Gyu Vin (ZEROBASEONE)",
-    "Personality": "ENFP"
+    "Name (Group)": "Kim Gyu Vin (AND2BLE)",
+    "Personality": "ENFP",
+    "Former Groups": ["ZEROBASEONE"]
   },
   {
     "Name (Group)": "Kim Gyuri",
@@ -5722,6 +5765,10 @@
     "Personality": "ENFP"
   },
   {
+    "Name (Group)": "Kim Yuna (KEYVEATZ)",
+    "Personality": "ISTP"
+  },
+  {
     "Name (Group)": "Kim Yuri",
     "Personality": "ISTP"
   },
@@ -5852,6 +5899,10 @@
   {
     "Name (Group)": "Kuhn (UP10TION)",
     "Personality": "ENFP"
+  },
+  {
+    "Name (Group)": "Kuk Chorok (OURBIRTHDAY)",
+    "Personality": "ESTP"
   },
   {
     "Name (Group)": "Kum Jun Hyeon (TIOT)",
@@ -6066,12 +6117,12 @@
     "Personality": "ESFP"
   },
   {
-    "Name (Group)": "Lee Chaeyeon (IZ*ONE)",
-    "Personality": "ISFJ"
-  },
-  {
     "Name (Group)": "Lee Chaemi",
     "Personality": "ENTP"
+  },
+  {
+    "Name (Group)": "Lee Chaeyeon (IZ*ONE)",
+    "Personality": "ISFJ"
   },
   {
     "Name (Group)": "Lee Chaeyun",
@@ -6760,6 +6811,10 @@
   {
     "Name (Group)": "Mark (NCT)",
     "Personality": "INFJ"
+  },
+  {
+    "Name (Group)": "Martin (CORTIS)",
+    "Personality": "INFP"
   },
   {
     "Name (Group)": "Marty: (MAVE:)",
@@ -7470,6 +7525,10 @@
     "Personality": "INFP"
   },
   {
+    "Name (Group)": "Newy (KEYVEATZ)",
+    "Personality": "INFJ"
+  },
+  {
     "Name (Group)": "Ni-ki (ENHYPEN)",
     "Personality": "ENTJ"
   },
@@ -7508,6 +7567,10 @@
   {
     "Name (Group)": "Nien (tripleS)",
     "Personality": "ESFP"
+  },
+  {
+    "Name (Group)": "Niko (H//PE Princess)",
+    "Personality": "ENFP"
   },
   {
     "Name (Group)": "Nina (IRRIS)",
@@ -7914,6 +7977,10 @@
     "Personality": "ENFP"
   },
   {
+    "Name (Group)": "Pinky/Kyulkyung (I.O.I)",
+    "Personality": "ESFP"
+  },
+  {
     "Name (Group)": "PLUMA",
     "Personality": "ENTJ"
   },
@@ -8090,16 +8157,17 @@
     "Personality": "ENFJ"
   },
   {
+    "Name (Group)": "Ricky (AND2BLE)",
+    "Personality": "INTP",
+    "Former Groups": ["ZEROBASEONE"]
+  },
+  {
     "Name (Group)": "Ricky (PICKUS)",
     "Personality": "ENFP"
   },
   {
     "Name (Group)": "Ricky (Teen Top)",
     "Personality": "ISTP"
-  },
-  {
-    "Name (Group)": "Ricky (ZEROBASEONE)",
-    "Personality": "INTP"
   },
   {
     "Name (Group)": "Rie (OnlyOneOf)",
@@ -8164,6 +8232,10 @@
   {
     "Name (Group)": "Rina (Weki Meki)",
     "Personality": "INTJ"
+  },
+  {
+    "Name (Group)": "Rino (H//PE Princess)",
+    "Personality": "ESFP"
   },
   {
     "Name (Group)": "Rino (IS:SUE)",
@@ -8422,6 +8494,10 @@
     "Personality": "ENFJ"
   },
   {
+    "Name (Group)": "Saki (TUIDE)",
+    "Personality": "INTJ"
+  },
+  {
     "Name (Group)": "Sakura (LE SSERAFIM)",
     "Personality": "INTP",
     "Former Groups": ["IZ*ONE"]
@@ -8507,6 +8583,10 @@
     "Personality": "ENTP"
   },
   {
+    "Name (Group)": "Seah (TUIDE)",
+    "Personality": "INFP"
+  },
+  {
     "Name (Group)": "Sebin (OMEGA X)",
     "Personality": "ENFP"
   },
@@ -8553,6 +8633,10 @@
   {
     "Name (Group)": "Seita (NEXZ)",
     "Personality": "INFJ"
+  },
+  {
+    "Name (Group)": "Sejeong (I.O.I)",
+    "Personality": "ENFP"
   },
   {
     "Name (Group)": "Sejun (VICTON)",
@@ -8615,6 +8699,10 @@
     "Personality": "ESFP"
   },
   {
+    "Name (Group)": "Seohee (TUIDE)",
+    "Personality": "ENTP"
+  },
+  {
     "Name (Group)": "Seoho (ONEUS)",
     "Personality": "INTP"
   },
@@ -8673,6 +8761,10 @@
   {
     "Name (Group)": "Seonghwa (ATEEZ)",
     "Personality": "ENFJ"
+  },
+  {
+    "Name (Group)": "Seonghyeon (CORTIS)",
+    "Personality": "INTP"
   },
   {
     "Name (Group)": "Seongil (82MAJOR)",
@@ -8749,6 +8841,10 @@
   {
     "Name (Group)": "SeoYeon (tripleS)",
     "Personality": "ISFP"
+  },
+  {
+    "Name (Group)": "Seoyeon (TUIDE)",
+    "Personality": "ENTP"
   },
   {
     "Name (Group)": "Seoyeon (YOURS)",
@@ -8957,6 +9053,10 @@
   {
     "Name (Group)": "Shin Hye-Sung (Shinhwa)",
     "Personality": "INFP"
+  },
+  {
+    "Name (Group)": "Shin Hyewon (OURBIRTHDAY)",
+    "Personality": "ISFP"
   },
   {
     "Name (Group)": "Shin Jaewon (The Wind)",
@@ -9224,6 +9324,10 @@
     "Personality": "ENTP"
   },
   {
+    "Name (Group)": "Sohye (I.O.I)",
+    "Personality": "INFP"
+  },
+  {
     "Name (Group)": "Sohyeon (YDS)",
     "Personality": "ESFP"
   },
@@ -9282,6 +9386,10 @@
   {
     "Name (Group)": "Son Junyong",
     "Personality": "INTP"
+  },
+  {
+    "Name (Group)": "Son Juone (KEYVEATZ)",
+    "Personality": "ESFP"
   },
   {
     "Name (Group)": "Son Juwon",
@@ -9558,6 +9666,10 @@
   {
     "Name (Group)": "Sujeong (Lovelyz)",
     "Personality": "INFJ"
+  },
+  {
+    "Name (Group)": "Sujin (H//PE Princess)",
+    "Personality": "ENTJ"
   },
   {
     "Name (Group)": "Sukjun (ABLUE)",
@@ -10040,12 +10152,16 @@
     "Personality": "ISFJ"
   },
   {
-    "Name (Group)": "U_Chae (PIXY)",
-    "Personality": "ESFP"
+    "Name (Group)": "U (OURBIRTHDAY)",
+    "Personality": "INFJ"
   },
   {
     "Name (Group)": "U-Know (TVXQ!)",
     "Personality": "ENFJ"
+  },
+  {
+    "Name (Group)": "U_Chae (PIXY)",
+    "Personality": "ESFP"
   },
   {
     "Name (Group)": "Uchae (NATURE)",
@@ -10070,6 +10186,10 @@
   {
     "Name (Group)": "Uka",
     "Personality": "ENFJ"
+  },
+  {
+    "Name (Group)": "Um Jione (KEYVEATZ)",
+    "Personality": "ISTP"
   },
   {
     "Name (Group)": "Um Jiwon",
@@ -10910,6 +11030,10 @@
     "Personality": "ENFJ"
   },
   {
+    "Name (Group)": "Yi Hani (TUIDE)",
+    "Personality": "ENFP"
+  },
+  {
     "Name (Group)": "Yichen (MODYSSEY)",
     "Personality": "INFJ"
   },
@@ -10970,8 +11094,9 @@
     "Personality": "ISFP"
   },
   {
-    "Name (Group)": "Yoo Seung Eon (EVNNE)",
-    "Personality": "ENFJ"
+    "Name (Group)": "Yoo Seung Eon (AND2BLE)",
+    "Personality": "ENFJ",
+    "Former Groups": ["EVNNE"]
   },
   {
     "Name (Group)": "Yoo Taeyang (SF9)",
@@ -10998,12 +11123,12 @@
     "Personality": "ISFP"
   },
   {
-    "Name (Group)": "YooJung (OnlyOneOf)",
-    "Personality": "ESFJ"
-  },
-  {
     "Name (Group)": "Yoojung (I.O.I)",
     "Personality": "ISFJ"
+  },
+  {
+    "Name (Group)": "YooJung (OnlyOneOf)",
+    "Personality": "ESFJ"
   },
   {
     "Name (Group)": "Yoojung (Weki Meki)",
@@ -11230,6 +11355,10 @@
     "Personality": "ENFP"
   },
   {
+    "Name (Group)": "YSY (H//PE Princess)",
+    "Personality": "INFP"
+  },
+  {
     "Name (Group)": "Yu (NEXZ)",
     "Personality": "ESFP"
   },
@@ -11330,11 +11459,6 @@
     "Personality": "ENFP"
   },
   {
-    "Name (Group)": "An Yujin (IVE)",
-    "Personality": "ISTP",
-    "Former Groups": ["IZ*ONE"]
-  },
-  {
     "Name (Group)": "Yujin (Kep1er)",
     "Personality": "ENFP"
   },
@@ -11345,6 +11469,10 @@
   {
     "Name (Group)": "Yuju (GFRIEND)",
     "Personality": "ENFJ"
+  },
+  {
+    "Name (Group)": "Yuju (H//PE Princess)",
+    "Personality": "ISFP"
   },
   {
     "Name (Group)": "Yujun",
@@ -11611,8 +11739,9 @@
     "Personality": "ISFP"
   },
   {
-    "Name (Group)": "Zhang Hao (ZEROBASEONE)",
-    "Personality": "ISFP"
+    "Name (Group)": "Zhang Hao (AND2BLE)",
+    "Personality": "ISFP",
+    "Former Groups": ["ZEROBASEONE"]
   },
   {
     "Name (Group)": "Zhang Ji Jun",
